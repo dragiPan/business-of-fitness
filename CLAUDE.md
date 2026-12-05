@@ -92,7 +92,9 @@ Materijali su u izvornom obliku na hrvatskom (Sven je iz Zagreba). Pravni i pore
 
 ## Git
 
-Folder je git repozitorijum. Posle veće izmene (novi materijali, dopuna MASTER REFERENCE, novi brend dokument) napravi commit sa kratkim opisom na srpskom.
+Folder je git repozitorijum, povezan sa GitHubom: https://github.com/dragiPan/business-of-fitness (grana `main`). Posle veće izmene (novi materijali, dopuna MASTER REFERENCE, novi brend dokument) napravi commit sa kratkim opisom na srpskom.
+
+**Novi pozivi i transkripti:** kad Dragi doda novi poziv, uvek ga obradi do kraja (sređen `.md`, oba indeksa u MASTER REFERENCI), napravi commit i odmah ga pošalji na GitHub (`git push`), bez posebnog pitanja. Dragi je to tražio kao stalno pravilo, da claude.ai projekat uvek ima najnovije materijale.
 
 ## Rad sa novim materijalima
 
