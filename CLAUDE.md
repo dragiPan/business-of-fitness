@@ -97,3 +97,5 @@ Folder je git repozitorijum. Posle veće izmene (novi materijali, dopuna MASTER 
 ## Rad sa novim materijalima
 
 Kad Dragi doda nove transkripte ili predavanja, stavi ih u odgovarajući podfolder, pregledaj samo nove fajlove i dopuni oba indeksa u MASTER REFERENCI.
+
+Whisper na tišini sam izmišlja redove ("Hvala što pratite kanal.", nizovi "Hvala.", "Ok." i slično). Kad Dragi traži da se transkript sredi: prebaci ga u `.md` u formatu ostalih transkripata ("Whisper transcript:" pa prazan red između rečenica), izbaci te redove, duži deo tišine označi sa `[...]`, obriši `.txt` (ostaje u git istoriji) i ažuriraj naziv u MASTER REFERENCI. Sam govor ne prepravljaj.
