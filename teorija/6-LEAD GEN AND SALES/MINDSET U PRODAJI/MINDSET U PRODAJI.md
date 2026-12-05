@@ -1,6 +1,6 @@
 OCR slajdova: 
 
-Slajd 1 
+Slajd 1 (iz drugog dela lekcije) 
 
 MINDSET U PRODAJI 
 
@@ -701,4 +701,106 @@ i kako generiramo
 upite potencijalnih klijenata 
 
 itd. 
+
+DEO 2 
+
+[...] 
+
+U jednom trenutku se nisam ni više trudio objašnjavati šta je to, čak sam i prestoio ljudima govoriti da se bavi tim, ako bi mi ljudi pitali šta sam rekao bi da sam trener na režim privatne treninge, tad sam radi u XFL-u, držim privatne treninge u XFL-u i to je to, jer kad bih rekao online coaching, to je uslijedila rasprava od sad premena šta je uopće to za kojim nisam imao živaca, pogotovo kad sam bio u pripravljama. 
+
+Danas kad kažem, uvinjio sam taj već primjer u prošlom programu, možda i u ovom, da se bavim online coachingom, ljudi znaju. 
+
+Ja sam bio na šišanju, ono, gdje sam sada šišan prvi put, klasično pričaš, u skučaju ima se baviš online coachingom, fitness trainers, žena odmah zna o čime riječi. 
+
+A sjećam se jednom prilikom ranije, kad sam se šišao, mislim da se šišao bilo za Evropske 2019. 
+
+Čime se baviš, kažem online coaching, greši godine, cijelo šišanje sam morao bi još nemaći, šta je online coaching, kako to funkcionira i slično. 
+
+Dakle, ljudi danas znaju i kada mi dobijemo upis za naš program i kada mi krenemo prodavati karakteristike, znači šta taj program. 
+
+Ljudima to ne znači previše, jer to su očekivali i tu nema nikakve diferencijacije od konkurencije, niti to ljudima daje nekakvu težinu i razlog da kupe baš naš program. 
+
+Mi smo u tom slušali samo još jedan program, pogotovo što morate uzeti u obzir da ako se osoba javila treneru, ne znači da se javila samo vam. 
+
+Vrlo vjerat ne kompaktirala još jednog trenera, to je normalna stvar, vi ako idete kupiti tenisice, ok, ako ste neke baš vidjeli da vam se sviđaju, idete isključivo po te. 
+
+Ali dobra su šansa da ćete prvo probat nekoliko različitih tenisica, nekoliko različitih djučana da se odlučite. 
+
+Isto i ako idete kupiti majicu, ako idete kupiti auto, stan, uvijek ćete probat i pogledat više različitih ponube, tako i ovdje. 
+
+I onda kad mi dobijemo takav upid i fokusiramo se samo na karakteristike, mi smo samo još jedan program u moru programa danas. 
+
+Danas je fitness popularan, sve više ljudi ga želi, samim time ima i puno trenera, kako je porosla potražnja, tako je porosla i ponuda. 
+
+Ali baš zato moramo imati inspravan mindset da bi mi mogli doći do značajnijih break-a klijenata koje želim. 
+
+A mindset nam mora biti da ne prodemo karakteristike. 
+
+Karakteristike idu na kraju. 
+
+Vidit ćete i sami kad dođem do lekcija o strukturi rodinog razgovora. 
+
+Znači te karakteristike idu na samom kraju kada smo tek prošli sve ostalo. 
+
+I opet kad prezentiramo te karakteristike, trudimo ih se prezentirati specifično u odnosu na cilj, problem i motivaciju te osobe. 
+
+U odnosu na situaciju te osobe. 
+
+Da im dočaramo kako će se naš program uklopiti baš za njih i kako će naš program rješiti njihov problem. 
+
+Znači ne prodajemo program, ne prodajemo karakteristike programa, prodajemo rješenje problemu. 
+
+Zato je bitna ona ciljena skupina koju sam svodnijao u marketingu i tamo sam spominjao i naglasio koliko je bitno da mi kroz naše teme u sadržaju jednim dijelom pokrivamo probleme i rješenja problema naše ciljene skupine. 
+
+To će onda za početak privući ljude za koje ima smisla da njim je nije prodajna. 
+
+A kad smo ih privući klikacu na profilu i kad imamo opciju s njima uči u prodajni razgovor, onda ne želimo sada taj tu odbaciti u vodu i prodavati karakteristike. 
+
+Nego želimo prodavati rješenje problema, specifično problema za našu ciljene skupinu. 
+
+Znači kada krenete ulaziti u te početničke i vaše prve prodjene razgove, zaboravite na to da naširok opisujete vaš program. 
+
+Tu nećete ljudima ništa dočarati, ili kao što sam već rekao znaju što taj program uključuje i to joj očekuju. 
+
+Ono na što se vi morate fokusirati je kako da svoj program pozicionirate i dočarate baš kao rješenje njihovog problema. 
+
+Znači vi se morate njima dojmiti kao najbolje moguće rješenje za njihov problem. 
+
+Jer svaka osoba koja će angažirati trenera ima problem nekih za doći do svojeg cilja. 
+
+Općanito je tako u životu. Ako imaš problem koji ne možeš reći sam, pitaš za pomoć ili angažiraš trusnu pomoć. 
+
+Tako i sa svim našim klijentima. Oni svi imaju određen cilj i određen problem zbog kojih do toj cilja ne mogu doći sami. 
+
+Mi moramo kroz naše prodajne sisteme i kroz naše prodajne razgovore pokazati da smo baš mi idealna rješenja njihovog problema, a ne neko drugi. 
+
+Tako da odmah u startu izbacite iz glave kada krene prodajni razgovor da priji pričate o vašem programu. 
+
+Niste bitni ni vi ni vaš program, bitan je potencijalni klijent. 
+
+Ovo su njegovi ciljevi, njegovi problemi i njegove motivacije. 
+
+Kad se postavite na taj način uz dio iz prvog dijela, ovaj mindset o prodaju iz prvog dijela uvoda u ovaj modu, 
+
+onda prodaj postaje, neću reći lagano, ali puno lakša, najbitan svega postaje puno smislenja. 
+
+Jer onda komunicirate na način s ljudima za koji to ima smisla. 
+
+Onda ne smarate nikog, onda nikom ništa ne uvaljujete i slično. 
+
+Jer baš onaj dio kojeg se dvojite da ćete vi u toj prodaj izvučat kod da nekom nešto uvaljujete, 
+
+će se desiti kada krenete prodavat karakteristike. 
+
+Kada vi nekom uporno tupite o svom programu, a on ne pokazuje interes. 
+
+A realno, osim ako nije baš hot hot lead, ni ne može pokazati interes ako nema taj dojem da je to rješenje njegovog problema. 
+
+Znači, zaboravite na karakteristike programa, fokusirajte se na to da prikažete ljudima kako će baš vaš program, 
+
+baš vaš pristup rješiti njihov specifični problem kojih hoće da dođu do njihov cilja. 
+
+A sad, kako to sve razraditi i detaljno postaviti u samim razgovorima i odabrati u našim leadovima, 
+
+i odabrati iz naših followera, iz naše publike ljudi koji su kvalitetan lead, to ćemo vidjeti u danju predavanju. 
 
