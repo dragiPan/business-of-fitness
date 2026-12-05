@@ -8,6 +8,8 @@ Podnaslov: PRODAJEMO RJEŠENJE PROBLEMA, A NE KARAKTERISTIKE!
 
 Whisper transcript: 
 
+DEO 1 
+
 I evo nas napokon 
 
 u modulu broj 6 kažem napokon 

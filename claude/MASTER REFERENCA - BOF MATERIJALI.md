@@ -1,7 +1,7 @@
 # MASTER REFERENCA: B.O.F. MATERIJALI (USMERIVAČ)
 
 Stanje: 2. oktobar 2026. Pokriva svih 53 dokumenta u projektu + PDF "KREIRANJE SADRŽAJA-BRKZ MEDIA".
-Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i `teorija/6-LEAD GEN AND SALES/MINDSET U PRODAJI/MINDSET U PRODAJI part 1.md` (modul 6). Ostali noviji fajlovi su navedeni u CLAUDE.md dok se ne dodaju ovde.
+Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i `teorija/6-LEAD GEN AND SALES/MINDSET U PRODAJI/MINDSET U PRODAJI.md` (modul 6). Ostali noviji fajlovi su navedeni u CLAUDE.md dok se ne dodaju ovde.
 
 ## PRAVILA KORIŠĆENJA (OBAVEZNO)
 
@@ -62,7 +62,7 @@ Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i `teori
 | datumi starta (najranije 2 nedelje posle uplate, ograničena mesta, sledeći termin), hitnost, depozit | 2026-12-05 Sales Call.md |
 | lead ostavi na seen, follow up poruke, dolazak do konačnog odgovora (da / ne / indirektno ne) | 2026-12-05 Sales Call.md |
 | cold lead po engagementu, otvorena pitanja umesto ponuđenih odgovora, jedno pitanje po poruci, ne obećavati pivo i cheat, ne "praviti se pametan", poruke vs pozivi, 3 meseca vs 12 nedelja | 2026-12-05 Sales Call.md |
-| mindset u prodaji, prodaja je pomaganje, cilj / problem / motivacija kao eliminaciono pitanje, odbiti leada kome ne možeš pomoći (trener koji želi više klijenata uživo), dugoročna reputacija vs brza zarada, primer coacha koji je propao za 2 meseca, manje nervoze kad neko ne kupi | MINDSET U PRODAJI part 1 |
+| mindset u prodaji, prodaja je pomaganje, cilj / problem / motivacija kao eliminaciono pitanje, odbiti leada kome ne možeš pomoći (trener koji želi više klijenata uživo), dugoročna reputacija vs brza zarada, primer coacha koji je propao za 2 meseca, manje nervoze kad neko ne kupi | MINDSET U PRODAJI |
 
 ### Onboarding i vođenje klijenata
 | Ključne reči / tema | Otvori |
@@ -150,7 +150,7 @@ Svaki red je samo orijentacija. Za sadržaj uvek otvori ceo dokument.
 | Marketing Call 7/19/2026 | marketing call | muškarci preduzetnici |
 | Marketing Call 9/10/2026 | marketing call | povrede i datum starta u prodaji |
 | Marketing Challenge | izazov | ocena value objave, emotivno prejedanje |
-| MINDSET U PRODAJI part 1 | modul 6 | uvod u modul 6 (lead gen i prodaja): prodaja je pomaganje, cilj/problem/motivacija, odbijanje leadova koji ne odgovaraju, reputacija; u folderu `teorija/6-LEAD GEN AND SALES/MINDSET U PRODAJI/` |
+| MINDSET U PRODAJI | modul 6 | uvod u modul 6 (lead gen i prodaja), svi delovi lekcije u jednom fajlu: prodaja je pomaganje, cilj/problem/motivacija, odbijanje leadova koji ne odgovaraju, reputacija; u folderu `teorija/6-LEAD GEN AND SALES/MINDSET U PRODAJI/` |
 | OBRT VS FIRMA | modul 1 (HR) | paušal, dohodak, j.d.o.o., doprinosi |
 | ORGANIZACIJA CHAT-ova I DM  | modul 3 | Skool kanali |
 | ORGANIZACIJA CONTENTA | modul 2 | mesečni plan, skripte, snimanje, analiza |
