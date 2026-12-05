@@ -1,6 +1,7 @@
 # MASTER REFERENCA: B.O.F. MATERIJALI (USMERIVAČ)
 
 Stanje: 2. oktobar 2026. Pokriva svih 53 dokumenta u projektu + PDF "KREIRANJE SADRŽAJA-BRKZ MEDIA".
+Dopuna 5. 12. 2026: dodat `calls/sales-calls/2026-12-05 Sales Call.txt`. Ostali noviji fajlovi su navedeni u CLAUDE.md dok se ne dodaju ovde.
 
 ## PRAVILA KORIŠĆENJA (OBAVEZNO)
 
@@ -54,6 +55,13 @@ Stanje: 2. oktobar 2026. Pokriva svih 53 dokumenta u projektu + PDF "KREIRANJE S
 | lead traži besplatan savet / makrose, definisanje cilja i roka, motivacija, skraćivanje pitch-a, cene, hitnost, rate, depozit, sumnja u trenera, zdravstvena stanja | Sales Call 18/9/2026 |
 | povrede i bolesti pre dogovora, hernija, porodilja, konkretan datum starta, pravilo dva propuštena poziva | Marketing Call 9/10/2026 |
 | follow up na upite, rezervacija, upitnik pre uplate | POČETNI SET UP  |
+| ceo DM razgovor od direktnog upita do zatvaranja, struktura cilj / problem / motivacija, cilj u brojevima i roku, disciplina vs motivacija u prodaji, lead traži kafu uživo | 2026-12-05 Sales Call.txt |
+| alergije, povrede i zdravstvena ograničenja pre saradnje (tri situacije: sprečava / otežava / nebitno), pitati na šta je tačno alergična | 2026-12-05 Sales Call.txt |
+| odvajanje prezentacije programa od cene, pitanje za dozvolu pre prezentacije, "kako ti se sviđa od 1 do 10", cena sa uslovima plaćanja (mesečno vs 3 meseca jednokratno, bez rata), pretpostavka kupovine ("koja opcija ti više odgovara") | 2026-12-05 Sales Call.txt |
+| "moram razmisliti", izolacija prigovora ("cenu na stranu, da li te nešto drugo sprečava"), objection handling kao najvažniji deo prodaje, ne odustati iz neprijatnosti | 2026-12-05 Sales Call.txt |
+| datumi starta (najranije 2 nedelje posle uplate, ograničena mesta, sledeći termin), hitnost, depozit | 2026-12-05 Sales Call.txt |
+| lead ostavi na seen, follow up poruke, dolazak do konačnog odgovora (da / ne / indirektno ne) | 2026-12-05 Sales Call.txt |
+| cold lead po engagementu, otvorena pitanja umesto ponuđenih odgovora, jedno pitanje po poruci, ne obećavati pivo i cheat, ne "praviti se pametan", poruke vs pozivi, 3 meseca vs 12 nedelja | 2026-12-05 Sales Call.txt |
 
 ### Onboarding i vođenje klijenata
 | Ključne reči / tema | Otvori |
@@ -117,6 +125,7 @@ Svaki red je samo orijentacija. Za sadržaj uvek otvori ceo dokument.
 |---|---|---|
 | 2026-08-20 Marketing Call.txt | marketing call | očevi 40+, Elite Dad Reset, ciljevi/problemi/frustracije, filter stavom |
 | 2026-08-22 Marketing Call.txt | marketing call | žene IR/Hashimoto/PCOS, asimetrije, terapija i lekar, primenljive teme |
+| 2026-12-05 Sales Call.txt | sales call | analiza tri DM razgovora (Aida x2, Roko): cilj/problem/motivacija, alergije, cena posle prezentacije, izolacija prigovora, datumi starta, follow up |
 | 26/7/2026  Q&A | Q&A | refundacije, telefon, neodgovorni klijent, niša roditelji, učestalost objava |
 | BOLOVI U LEĐIMA | modul 4 | hernija, vežbe za leđa, vrat, torakalni i lumbalni deo |
 | BOT-PROMPT.md | interno | JSON šema plana treninga, aktuelna verzija |
