@@ -1,0 +1,5 @@
+Parafrazirani transcript:  
+
+  
+
+raspored chat-ova > skool > nazalost nemam opciju ovo all > dokle god ste pod all mozete videte moje pinovane objave pa je pomesano > zato bolje je u tabovim menjati koje chat-ove zelis koristit/videte > general discussion je za generalno stvari moze se i zezati tamo ali nemojte preterivati > politicke stavove, svadje bice obrisan > moze se ici van fitnesa i druziti se ali zdrav razum prema hybrid i online coaching > daily wins > post-ujemo pobede > postave veci krajnji stil i zaborave slaviti manje pobede > da stalno ostanemo motivisani > delimo male dnevne pobede > nisu iskljucivo u finansijskom smislu > dobijanje klijenta > dosli do prve transformacije > sta god smatrate da je pobeda za vas podelite ovde slobodno > chat ce imati smisla ako smo aktivni i podrzavamo se svi > client chats > situacije sa klijentima > marketing chat slicno  
