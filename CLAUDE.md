@@ -36,7 +36,7 @@ BUSINESS OF FITNESS/
 │   ├── 3-onboarding-i-vodjenje-klijenata/  početni setup, praćenje napretka, video korekcije, chat/DM, sezonski pristup
 │   ├── 4-trening/             baseline plan, programiranje 1 i 2, splitovi, slabe tačke, kućni trening, leđa, trudnoća, ciklus
 │   ├── 5-ishrana/             plan ishrane, pomoćni alati, recovery/reverse/korekcije
-│   └── 6-LEAD GEN AND SALES/  modul 6: generisanje leadova i prodaja (MINDSET U PRODAJI...)
+│   └── 6-LEAD GEN AND SALES/  modul 6: generisanje leadova i prodaja (MINDSET U PRODAJI, DIRECT MARKETING LEAD GENERATION...)
 ├── calls/                     transkripti praktičnih poziva
 │   ├── client-calls/          slaganje programa uživo, slučajevi (Hashimoto i IR, trudnoća)
 │   ├── marketing-calls/       niše, analize profila

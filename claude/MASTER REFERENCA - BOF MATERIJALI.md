@@ -1,7 +1,7 @@
 # MASTER REFERENCA: B.O.F. MATERIJALI (USMERIVAČ)
 
 Stanje: 2. oktobar 2026. Pokriva svih 53 dokumenta u projektu + PDF "KREIRANJE SADRŽAJA-BRKZ MEDIA".
-Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i `teorija/6-LEAD GEN AND SALES/MINDSET U PRODAJI/MINDSET U PRODAJI.md` (modul 6). Ostali noviji fajlovi su navedeni u CLAUDE.md dok se ne dodaju ovde.
+Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 6 u `teorija/6-LEAD GEN AND SALES/` (MINDSET U PRODAJI, DIRECT MARKETING LEAD GENERATION), svaka lekcija u svom folderu. Ostali noviji fajlovi su navedeni u CLAUDE.md dok se ne dodaju ovde.
 
 ## PRAVILA KORIŠĆENJA (OBAVEZNO)
 
@@ -64,6 +64,10 @@ Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i `teori
 | cold lead po engagementu, otvorena pitanja umesto ponuđenih odgovora, jedno pitanje po poruci, ne obećavati pivo i cheat, ne "praviti se pametan", poruke vs pozivi, 3 meseca vs 12 nedelja | 2026-12-05 Sales Call.md |
 | mindset u prodaji, prodaja je pomaganje, cilj / problem / motivacija kao eliminaciono pitanje, odbiti leada kome ne možeš pomoći (trener koji želi više klijenata uživo), dugoročna reputacija vs brza zarada, primer coacha koji je propao za 2 meseca, manje nervoze kad neko ne kupi | MINDSET U PRODAJI |
 | prodajemo rešenje problema a ne karakteristike programa, karakteristike tek na kraju razgovora i vezane za cilj / problem / motivaciju, lead pita više trenera, diferencijacija od konkurencije, ne "uvaljivati" program | MINDSET U PRODAJI |
+| šta je lead, hot / warm / cold / dead lead, cold lead postaje warm kroz komunikaciju, re-engage starih ljudi koji su pitali za savete, dead lead (maloletni, zdravstveni problem, kućni trening), ne skraćivati proceduru ni kod hot leada | DIRECT MARKETING LEAD GENERATION |
+| faktori lead generationa (broj publike, mesečni rast 200-300 pratilaca, vrsta sadržaja, oglasi, kvalitet poruka, 2 h dnevno), ganjati broj klozeva a ne pratilaca | DIRECT MARKETING LEAD GENERATION |
+| inbound / outbound / resurfacing poruke, follow up najviše 3 puta, outreach i uz budžet za oglase, kako naći outbound leadove (pratioci, story), provera profila pre javljanja | DIRECT MARKETING LEAD GENERATION |
+| uvodna poruka: bez copy paste (shadow ban), više verzija i rotacija, ime osobe, cilj je otkriti konkretan problem, Lovrin trik "zbog čega si na profilu", poruka po odgovoru iz ankete | DIRECT MARKETING LEAD GENERATION |
 
 ### Onboarding i vođenje klijenata
 | Ključne reči / tema | Otvori |
@@ -140,6 +144,7 @@ Svaki red je samo orijentacija. Za sadržaj uvek otvori ceo dokument.
 | CONTENT STRATEGIJA - PRAKSA | modul 2 | algoritam, metrike, formati, učestalost, trial reel |
 | CONTENT STRATEGIJA - TEORIJA | modul 2 | ciljna grupa, platforme, grow/value/sales, setup profila |
 | DELEGIRANJE ZADATKA | modul 1 | šta delegirati, matrica ljubav i novac |
+| DIRECT MARKETING LEAD GENERATION | modul 6 | ko je lead, hot/warm/cold/dead, faktori lead generationa, inbound/outbound/resurfacing poruke, follow up 3 puta, uvodna poruka bez copy paste; u folderu `teorija/6-LEAD GEN AND SALES/DIRECT MARKETING LEAD GENERATION/` |
 | HASHIMOTO I IR  | slučaj | cela saradnja, štitna, insulinska rezistencija |
 | IZGRADNJA OSOBNOG BRENDA  | modul 1 | online coaching, lični brend, hybrid |
 | IZRADA PLANA PREHRANE  | modul 5 | TDEE, makrosi, obroci, namirnice |
