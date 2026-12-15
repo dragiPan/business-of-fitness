@@ -1,7 +1,7 @@
 # MASTER REFERENCA: B.O.F. MATERIJALI (USMERIVAČ)
 
 Stanje: 2. oktobar 2026. Pokriva svih 53 dokumenta u projektu + PDF "KREIRANJE SADRŽAJA-BRKZ MEDIA".
-Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 6 u `teorija/6-LEAD GEN AND SALES/` (MINDSET U PRODAJI, DIRECT MARKETING LEAD GENERATION), svaka lekcija u svom folderu. Dopuna 15. 12. 2026: dodata lekcija modula 6 TIPOVI OSOBA U PRODAJI (`teorija/6-LEAD GEN AND SALES/TIPOVI OSOBA U PRODAJI/`) i Svenov INTRO WEBINAR (`webinari/`). Ostali noviji fajlovi su navedeni u CLAUDE.md dok se ne dodaju ovde.
+Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 6 u `teorija/6-LEAD GEN AND SALES/` (MINDSET U PRODAJI, DIRECT MARKETING LEAD GENERATION), svaka lekcija u svom folderu. Dopuna 15. 12. 2026: dodata lekcija modula 6 TIPOVI OSOBA U PRODAJI (`teorija/6-LEAD GEN AND SALES/TIPOVI OSOBA U PRODAJI/`) i Svenov INTRO WEBINAR (`webinari/`). Dopuna 15. 12. 2026 (2): dodati `calls/marketing-calls/2026-12-06 Marketing call - Žene nakon porađanja i poduzetnici-roditelji.md` (uz screenshot beleški `marketing jovana i adrian.png`) i `calls/qa/2026-12-06 Q&A call - Prodajni proces, plaćanja i AI editing.md`. Ostali noviji fajlovi su navedeni u CLAUDE.md dok se ne dodaju ovde.
 
 ## PRAVILA KORIŠĆENJA (OBAVEZNO)
 
@@ -47,6 +47,11 @@ Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 
 | primer niše: muškarci preduzetnici početnici | Marketing Call 7/19/2026 |
 | primer niše: trudnoća i mame | Marketing Call 31/7/2026 |
 | primer niše: očevi 40+, Elite Dad Reset, Facebook za stariju publiku | 2026-08-20 Marketing Call.txt |
+| primer niše: žene posle porođaja (dijastaza, inkontinencija, prolaps, Hashimoto, IR), kućni trening, strah od teretane, stid | 2026-12-06 Marketing call - Žene nakon porađanja i poduzetnici-roditelji.md |
+| primer niše: preduzetnici roditelji 30-50, nemaju vremena, „balans“ je izlizana reč, briga o sebi, osećaj krivice, manjak sna i stres | 2026-12-06 Marketing call - Žene nakon porađanja i poduzetnici-roditelji.md |
+| TOF / MOF / BOF teme i formati po ciljnoj grupi: b-roll + voiceover, comparison (dobra / loša strana), cooking, split screen talking head, ranking (tier lista), „mini vlog“, case study vs before and after sa kontekstom | 2026-12-06 Marketing call - Žene nakon porađanja i poduzetnici-roditelji.md |
+| testirati svaku temu 1-2 puta, pa reciklirati pobednike kroz sve formate (Svenov video sa kaktusom ~30 puta), recikliranje transformacija, marketing je „dosadan“ | 2026-12-06 Marketing call - Žene nakon porađanja i poduzetnici-roditelji.md |
+| montaža bez editora, preširok kadar za talking head (zumirati u Edits), AI lekcija za editovanje videa preko Claude-a, lekcija videografija (Gabriel), oznaka „AI“ na Instagramu, loša objava je naša greška, a ne shadow ban | 2026-12-06 Q&A call - Prodajni proces, plaćanja i AI editing.md |
 
 ### Prodaja (DM i pozivi)
 | Ključne reči / tema | Otvori |
@@ -56,6 +61,8 @@ Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 
 | lead traži besplatan savet / makrose, definisanje cilja i roka, motivacija, skraćivanje pitch-a, cene, hitnost, rate, depozit, sumnja u trenera, zdravstvena stanja | Sales Call 18/9/2026 |
 | povrede i bolesti pre dogovora, hernija, porodilja, konkretan datum starta, pravilo dva propuštena poziva | Marketing Call 9/10/2026 |
 | follow up na upite, rezervacija, upitnik pre uplate | POČETNI SET UP  |
+| tok posle prodaje kad nema sajta (Instagram pa WhatsApp): prodaja je sigurna tek kad novac legne na račun, lažne potvrde uplate, upitnik copy paste na WhatsApp, start najranije 2 nedelje posle uplate, uvek konkretan datum starta (primer Black Friday: klijenti koji nisu iskoristili uplaćena 3 meseca) | 2026-12-06 Q&A call - Prodajni proces, plaćanja i AI editing.md |
+| načini plaćanja: transakcijsko plaćanje (QR, IBAN) kao glavno, devizna plaćanja sporo i skupo, Stripe kao rezerva (isplata samo na račun firme, verovatno ne radi u Srbiji), klijenti van Srbije | 2026-12-06 Q&A call - Prodajni proces, plaćanja i AI editing.md |
 | ceo DM razgovor od direktnog upita do zatvaranja, struktura cilj / problem / motivacija, cilj u brojevima i roku, disciplina vs motivacija u prodaji, lead traži kafu uživo | 2026-12-05 Sales Call.md |
 | alergije, povrede i zdravstvena ograničenja pre saradnje (tri situacije: sprečava / otežava / nebitno), pitati na šta je tačno alergična | 2026-12-05 Sales Call.md |
 | odvajanje prezentacije programa od cene, pitanje za dozvolu pre prezentacije, "kako ti se sviđa od 1 do 10", cena sa uslovima plaćanja (mesečno vs 3 meseca jednokratno, bez rata), pretpostavka kupovine ("koja opcija ti više odgovara") | 2026-12-05 Sales Call.md |
@@ -134,6 +141,8 @@ Svaki red je samo orijentacija. Za sadržaj uvek otvori ceo dokument.
 |---|---|---|
 | 2026-08-20 Marketing Call.txt | marketing call | očevi 40+, Elite Dad Reset, ciljevi/problemi/frustracije, filter stavom |
 | 2026-08-22 Marketing Call.txt | marketing call | žene IR/Hashimoto/PCOS, asimetrije, terapija i lekar, primenljive teme |
+| 2026-12-06 Marketing call - Žene nakon porađanja i poduzetnici-roditelji.md | marketing call | Jovana (žene posle porođaja, kućni trening) i Adrian (preduzetnici roditelji): ciljevi / problemi / frustracije, TOF / MOF / BOF teme i formati, testiranje i recikliranje tema; na početku prepis beleški sa ekrana |
+| 2026-12-06 Q&A call - Prodajni proces, plaćanja i AI editing.md | Q&A | počinje usred poziva; Dragijeva pitanja: tok od DM-a do uplate i upitnika, datum starta, Stripe i plaćanja iz inostranstva; Josip: editor, zumiranje kadra, AI editovanje preko Claude-a |
 | 2026-12-05 Sales Call.md | sales call | analiza tri DM razgovora (Aida x2, Roko): cilj/problem/motivacija, alergije, cena posle prezentacije, izolacija prigovora, datumi starta, follow up |
 | 26/7/2026  Q&A | Q&A | refundacije, telefon, neodgovorni klijent, niša roditelji, učestalost objava |
 | BOLOVI U LEĐIMA | modul 4 | hernija, vežbe za leđa, vrat, torakalni i lumbalni deo |
