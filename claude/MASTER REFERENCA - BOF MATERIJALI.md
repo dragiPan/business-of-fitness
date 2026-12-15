@@ -1,7 +1,7 @@
 # MASTER REFERENCA: B.O.F. MATERIJALI (USMERIVAČ)
 
 Stanje: 2. oktobar 2026. Pokriva svih 53 dokumenta u projektu + PDF "KREIRANJE SADRŽAJA-BRKZ MEDIA".
-Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 6 u `teorija/6-LEAD GEN AND SALES/` (MINDSET U PRODAJI, DIRECT MARKETING LEAD GENERATION), svaka lekcija u svom folderu. Ostali noviji fajlovi su navedeni u CLAUDE.md dok se ne dodaju ovde.
+Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 6 u `teorija/6-LEAD GEN AND SALES/` (MINDSET U PRODAJI, DIRECT MARKETING LEAD GENERATION), svaka lekcija u svom folderu. Dopuna 15. 12. 2026: dodata lekcija modula 6 TIPOVI OSOBA U PRODAJI (`teorija/6-LEAD GEN AND SALES/TIPOVI OSOBA U PRODAJI/`) i Svenov INTRO WEBINAR (`webinari/`). Ostali noviji fajlovi su navedeni u CLAUDE.md dok se ne dodaju ovde.
 
 ## PRAVILA KORIŠĆENJA (OBAVEZNO)
 
@@ -28,6 +28,7 @@ Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 
 | troškovi firme, priznati troškovi, porez na dobit, plata u naravi, reprezentacija, auto, likvidnost (HR) | ORGANIZACIJA TROŠKOVA |
 | podsticaji, HZZ, samozapošljavanje, poslovni plan, bespovratna sredstva (HR) | POTICAJI ZA SAMOZAPOŠLJAVANJE |
 | popust, akcija, Black Friday, Cyber Monday, Božić, blagdani, one time offer | POPUSTI I BLAGDANI |
+| zašto online coaching a ne privatni treninzi, šta se promenilo u fitnesu (social proof umesto diploma, COVID, GLP-1, AI, sistemi marketinga i prodaje), hybrid coaching 2-3 meseca uživo pa online, cena 100 € mesečno, legalno poslovanje, ulaganje vs trošak (editor, videograf), šta mora da sadrži online coaching usluga, nedeljni update, strah od komentara | INTRO WEBINAR SVEG |
 | refundacija, poslovni vs privatni telefon, neodgovoran klijent, 1 objava dnevno, poverenje, diplome | 26/7/2026  Q&A |
 
 ### Marketing i sadržaj
@@ -117,6 +118,8 @@ Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 
 
 ### Dragijevi interni dokumenti
 | Tema | Otvori |
+| tipovi osoba u prodaji (bull / owl / sheep / tiger), prilagoditi ton i tempo razgovora tipu, uvek jedan dominantan tip, lakše se vidi na pozivu nego u porukama | TIPOVI OSOBA U PRODAJI |
+| bull: ego, misli da zna više, rešeta pitanjima i traži "kako" iz straha da ga ne iskoristiš, ostati smiren, izazvati ga nazad pitanjima i rezultatima, posle brzo odlučuje; owl: detaljna pitanja, dokazi i transformacije, ne požurivati, ostaviti prostor za double check i follow up; sheep: nesiguran, voditi ga i "naređivati", oprezno kod close-a da ne kupi iz neprijatnosti (ghosting); tiger: veseo, razgovor beži na sporedne teme, vratiti ga na cilj / problem / motivaciju, ceni poštovanje, kupuje lako | TIPOVI OSOBA U PRODAJI |
 |---|---|
 | JSON format za izvoz plana treninga u dizajner (aktuelna verzija) | BOT-PROMPT.md |
 | starija verzija istog bot prompta | BOTPROMPT_WORKOUT.md |
@@ -145,6 +148,7 @@ Svaki red je samo orijentacija. Za sadržaj uvek otvori ceo dokument.
 | CONTENT STRATEGIJA - TEORIJA | modul 2 | ciljna grupa, platforme, grow/value/sales, setup profila |
 | DELEGIRANJE ZADATKA | modul 1 | šta delegirati, matrica ljubav i novac |
 | DIRECT MARKETING LEAD GENERATION | modul 6 | ko je lead, hot/warm/cold/dead, faktori lead generationa, inbound/outbound/resurfacing poruke, follow up 3 puta, uvodna poruka bez copy paste; u folderu `teorija/6-LEAD GEN AND SALES/DIRECT MARKETING LEAD GENERATION/` |
+| INTRO WEBINAR SVEG | webinar | Svenov uvodni webinar "Online coaching 101": zašto online coaching, šta se promenilo u fitnesu, privatni treninzi vs online vs hybrid, cena, legalno poslovanje, ulaganje vs trošak, sadržaj usluge; u folderu `webinari/` |
 | HASHIMOTO I IR  | slučaj | cela saradnja, štitna, insulinska rezistencija |
 | IZGRADNJA OSOBNOG BRENDA  | modul 1 | online coaching, lični brend, hybrid |
 | IZRADA PLANA PREHRANE  | modul 5 | TDEE, makrosi, obroci, namirnice |
@@ -179,6 +183,7 @@ Svaki red je samo orijentacija. Za sadržaj uvek otvori ceo dokument.
 | Sales Call 8-8-2026 | sales call | tipovi leadova, prva poruka, prigovori, dead lead |
 | STORY FRAMEWORKS  | modul 2 | tipovi story-ja |
 | STRUKTURA SHORT FORM CONTENTA  | modul 2 | hook, sub hook, CTA |
+| TIPOVI OSOBA U PRODAJI | modul 6 | treća lekcija modula 6: četiri tipa osoba (bull, owl, sheep, tiger), kako svakom prilagoditi ton, tempo i close; u folderu `teorija/6-LEAD GEN AND SALES/TIPOVI OSOBA U PRODAJI/` |
 | TRENING SLABIH TOČAKA | modul 4 | slabe tačke, specijalizacija |
 | TRENING U KUČNIM UVJETIMA  | modul 4 | kućni trening |
 | TRUDNOCA  SALES CALL | slučaj | cela saradnja kroz trudnoću |
@@ -191,7 +196,7 @@ Svaki red je samo orijentacija. Za sadržaj uvek otvori ceo dokument.
 
 ## ŠTA JOŠ NIJE U PROJEKTU (pominje se u materijalima)
 
-- Predavanje "Flow prodajnog razgovora" (Modul 6) i predavanje o tipovima osoba u prodaji.
+- Predavanje "Flow prodajnog razgovora" (Modul 6).
 - Ceo Modul 7 (oglasi, Ads Manager, Pixel/CAPI).
 - Teorijsko predavanje o Hashimotu i IR (na koje se poziva slučaj).
 - Marketing call "analiza profila" i poseban Q&A za tri specijalna slučaja.

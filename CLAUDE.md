@@ -36,12 +36,13 @@ BUSINESS OF FITNESS/
 │   ├── 3-onboarding-i-vodjenje-klijenata/  početni setup, praćenje napretka, video korekcije, chat/DM, sezonski pristup
 │   ├── 4-trening/             baseline plan, programiranje 1 i 2, splitovi, slabe tačke, kućni trening, leđa, trudnoća, ciklus
 │   ├── 5-ishrana/             plan ishrane, pomoćni alati, recovery/reverse/korekcije
-│   └── 6-LEAD GEN AND SALES/  modul 6: generisanje leadova i prodaja (MINDSET U PRODAJI, DIRECT MARKETING LEAD GENERATION...)
+│   └── 6-LEAD GEN AND SALES/  modul 6: generisanje leadova i prodaja (MINDSET U PRODAJI, DIRECT MARKETING LEAD GENERATION, TIPOVI OSOBA U PRODAJI...)
 ├── calls/                     transkripti praktičnih poziva
 │   ├── client-calls/          slaganje programa uživo, slučajevi (Hashimoto i IR, trudnoća)
 │   ├── marketing-calls/       niše, analize profila
 │   ├── sales-calls/           DM razgovori, leadovi, prigovori, pitch
 │   └── qa/                    Q&A sesije i Problem Call
+├── webinari/                Svenovi webinari (INTRO WEBINAR: Online coaching 101)
 ├── izazovi/                   Client Challenge, Marketing Challenge
 ├── moj-brend/                 Dragijevi lični materijali: Routine King Design, OWN Analiza Profila, OWN Marketing Call
 └── claude/                    interni dokumenti za Claude: MASTER REFERENCA, handoff, bot promptovi, UPGRADE-NOTES
