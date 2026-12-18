@@ -76,6 +76,12 @@ Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 
 | faktori lead generationa (broj publike, mesečni rast 200-300 pratilaca, vrsta sadržaja, oglasi, kvalitet poruka, 2 h dnevno), ganjati broj klozeva a ne pratilaca | DIRECT MARKETING LEAD GENERATION |
 | inbound / outbound / resurfacing poruke, follow up najviše 3 puta, outreach i uz budžet za oglase, kako naći outbound leadove (pratioci, story), provera profila pre javljanja | DIRECT MARKETING LEAD GENERATION |
 | uvodna poruka: bez copy paste (shadow ban), više verzija i rotacija, ime osobe, cilj je otkriti konkretan problem, Lovrin trik "zbog čega si na profilu", poruka po odgovoru iz ankete | DIRECT MARKETING LEAD GENERATION |
+| tipovi osoba u prodaji (bull / owl / sheep / tiger), prilagoditi ton i tempo razgovora tipu, uvek jedan dominantan tip, lakše se vidi na pozivu nego u porukama | TIPOVI OSOBA U PRODAJI |
+| bull: ego, misli da zna više, rešeta pitanjima i traži "kako" iz straha da ga ne iskoristiš, ostati smiren, izazvati ga nazad pitanjima i rezultatima, posle brzo odlučuje; owl: detaljna pitanja, dokazi i transformacije, ne požurivati, ostaviti prostor za double check i follow up; sheep: nesiguran, voditi ga i "naređivati", oprezno kod close-a da ne kupi iz neprijatnosti (ghosting); tiger: veseo, razgovor beži na sporedne teme, vratiti ga na cilj / problem / motivaciju, ceni poštovanje, kupuje lako | TIPOVI OSOBA U PRODAJI |
+| sales funnel (put od prvog kontakta do kupca), organski vs oglasi, nikad samo jedan izvor klijenata (2-3 aktivna funnela + 1 u pripremi, inače rupa od 2-4 nedelje u prodaji), preporuka nije funnel, afilijacije | SALES FUNNEL-i |
+| DM funnel i story funnel (follow, engagement, story, follower ads → DM outbound outreach → close ili follow up / freebie), početi od DM funnela da se izbrusi prodajna veština bez budžeta | SALES FUNNEL-i |
+| lead magnet funnel: besplatna vrednost (e-book, recepti, priručnik) za upsell umesto naplate, CTA "pošalji / komentariši reč", tražiti utiske pa započeti razgovor posle 1-2 nedelje, lako za konzumiranje, ManyChat, recikliranje kroz oglase; direktni upiti i retarget | SALES FUNNEL-i |
+| closed group funnel (Skool, Facebook, Discord): dodatni besplatni sadržaj, kontakt podaci i Meta integracija (pixel, CAPI), warm / hot leadovi, inbound i outbound outreach; VSL funnel: landing page sa video sales letterom / webinarom, case study, text copy, FAQ, CTA; kombinovanje funnela i retarget između njih | SALES FUNNEL-i |
 
 ### Onboarding i vođenje klijenata
 | Ključne reči / tema | Otvori |
@@ -125,8 +131,6 @@ Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 
 
 ### Dragijevi interni dokumenti
 | Tema | Otvori |
-| tipovi osoba u prodaji (bull / owl / sheep / tiger), prilagoditi ton i tempo razgovora tipu, uvek jedan dominantan tip, lakše se vidi na pozivu nego u porukama | TIPOVI OSOBA U PRODAJI |
-| bull: ego, misli da zna više, rešeta pitanjima i traži "kako" iz straha da ga ne iskoristiš, ostati smiren, izazvati ga nazad pitanjima i rezultatima, posle brzo odlučuje; owl: detaljna pitanja, dokazi i transformacije, ne požurivati, ostaviti prostor za double check i follow up; sheep: nesiguran, voditi ga i "naređivati", oprezno kod close-a da ne kupi iz neprijatnosti (ghosting); tiger: veseo, razgovor beži na sporedne teme, vratiti ga na cilj / problem / motivaciju, ceni poštovanje, kupuje lako | TIPOVI OSOBA U PRODAJI |
 |---|---|
 | JSON format za izvoz plana treninga u dizajner (aktuelna verzija) | BOT-PROMPT.md |
 | starija verzija istog bot prompta | BOTPROMPT_WORKOUT.md |
@@ -192,6 +196,7 @@ Svaki red je samo orijentacija. Za sadržaj uvek otvori ceo dokument.
 | Sales Call 8-8-2026 | sales call | tipovi leadova, prva poruka, prigovori, dead lead |
 | STORY FRAMEWORKS  | modul 2 | tipovi story-ja |
 | STRUKTURA SHORT FORM CONTENTA  | modul 2 | hook, sub hook, CTA |
+| SALES FUNNEL-i | modul 6 | sales funnel i organski funneli: DM i story funnel, lead magnets i direct leads funnel, closed group funnel (Skool), VSL funnel, kombinovanje i retarget; u folderu `teorija/6-LEAD GEN AND SALES/SALES FUNNEL-i/` |
 | TIPOVI OSOBA U PRODAJI | modul 6 | treća lekcija modula 6: četiri tipa osoba (bull, owl, sheep, tiger), kako svakom prilagoditi ton, tempo i close; u folderu `teorija/6-LEAD GEN AND SALES/TIPOVI OSOBA U PRODAJI/` |
 | TRENING SLABIH TOČAKA | modul 4 | slabe tačke, specijalizacija |
 | TRENING U KUČNIM UVJETIMA  | modul 4 | kućni trening |
