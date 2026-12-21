@@ -1,7 +1,7 @@
 # MASTER REFERENCA: B.O.F. MATERIJALI (USMERIVAČ)
 
 Stanje: 2. oktobar 2026. Pokriva svih 53 dokumenta u projektu + PDF "KREIRANJE SADRŽAJA-BRKZ MEDIA".
-Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 6 u `teorija/6-LEAD GEN AND SALES/` (MINDSET U PRODAJI, DIRECT MARKETING LEAD GENERATION), svaka lekcija u svom folderu. Dopuna 15. 12. 2026: dodata lekcija modula 6 TIPOVI OSOBA U PRODAJI (`teorija/6-LEAD GEN AND SALES/TIPOVI OSOBA U PRODAJI/`) i Svenov INTRO WEBINAR (`webinari/`). Dopuna 15. 12. 2026 (2): dodati `calls/marketing-calls/2026-12-06 Marketing call - Žene nakon porađanja i poduzetnici-roditelji.md` (uz screenshot beleški `marketing jovana i adrian.png`) i `calls/qa/2026-12-06 Q&A call - Prodajni proces, plaćanja i AI editing.md`. Ostali noviji fajlovi su navedeni u CLAUDE.md dok se ne dodaju ovde.
+Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 6 u `teorija/6-LEAD GEN AND SALES/` (MINDSET U PRODAJI, DIRECT MARKETING LEAD GENERATION), svaka lekcija u svom folderu. Dopuna 15. 12. 2026: dodata lekcija modula 6 TIPOVI OSOBA U PRODAJI (`teorija/6-LEAD GEN AND SALES/TIPOVI OSOBA U PRODAJI/`) i Svenov INTRO WEBINAR (`webinari/`). Dopuna 15. 12. 2026 (2): dodati `calls/marketing-calls/2026-12-06 Marketing call - Žene nakon porađanja i poduzetnici-roditelji.md` (uz screenshot beleški `marketing jovana i adrian.png`) i `calls/qa/2026-12-06 Q&A call - Prodajni proces, plaćanja i AI editing.md`. Dopuna 21. 12. 2026: dodate lekcije modula 6 SALES FUNNEL-i, SCA - UVOD (Lovrino predstavljanje) i STORY FUNNELS (uz screenshotove slajdova 9 i 10), svaka u svom folderu u `teorija/6-LEAD GEN AND SALES/`. Ostali noviji fajlovi su navedeni u CLAUDE.md dok se ne dodaju ovde.
 
 ## PRAVILA KORIŠĆENJA (OBAVEZNO)
 
@@ -82,6 +82,11 @@ Dopuna 5. 12. 2026: dodati `calls/sales-calls/2026-12-05 Sales Call.md` i modul 
 | DM funnel i story funnel (follow, engagement, story, follower ads → DM outbound outreach → close ili follow up / freebie), početi od DM funnela da se izbrusi prodajna veština bez budžeta | SALES FUNNEL-i |
 | lead magnet funnel: besplatna vrednost (e-book, recepti, priručnik) za upsell umesto naplate, CTA "pošalji / komentariši reč", tražiti utiske pa započeti razgovor posle 1-2 nedelje, lako za konzumiranje, ManyChat, recikliranje kroz oglase; direktni upiti i retarget | SALES FUNNEL-i |
 | closed group funnel (Skool, Facebook, Discord): dodatni besplatni sadržaj, kontakt podaci i Meta integracija (pixel, CAPI), warm / hot leadovi, inbound i outbound outreach; VSL funnel: landing page sa video sales letterom / webinarom, case study, text copy, FAQ, CTA; kombinovanje funnela i retarget između njih | SALES FUNNEL-i |
+| ko je Lovro Varga i zašto predaje DM setting i DM closing, DM closing nije isto što i prodajni poziv, prilagođeno balkanskoj publici, ljudi kupuju rešenje problema a ne plan (primer detoks soka), ne kopirati poruke doslovno nego shvatiti poentu, delegiranje na appointment settera ili closera | SCA - UVOD |
+| story funnel (lijevak), direktni vs indirektni funneli, direct / indirect / engagement leadovi (Lovrina podela), transformacije i recenzije sa stickerom, ankete, slideri, lajk na story, CTA i ključna reč, odgovori na story ("ovo znaju samo moji klijenti"), funnel kroz više storija, sales postovi kao funnel | STORY FUNNELS |
+| odnos 80/20 indirektnih i direktnih funnela, indirektni 1 do 2x nedeljno, direktni 1 do 2x mesečno, menjati format i priču, ljudi su imuni na previše anketa, biti kreativan | STORY FUNNELS |
+| uvodna poruka posle story funnela: dnevni limit oko 60 poruka u DM (pratioci, lajkovi na objavu) vs story reply koji ne ulazi u limit, kako raditi outreach sa liste glasova, copy paste samo kao story reply, ime i pol, poruka koja "servira na volej" cilj / problem / prehranu i trening / motivaciju, follow up kroz anketu za osobe sa kojima je razgovor stao | STORY FUNNELS |
+| primeri DM prepiski: direct (transformacija + CTA, ključna reč "COACHING", odmah pitanje za cilj kroz 90 dana) i indirect (anketa o ceni zdrave hrane, anketa skidanje vs dobijanje kg, slider na transformaciji, lajk na story) | STORY FUNNELS |
 
 ### Onboarding i vođenje klijenata
 | Ključne reči / tema | Otvori |
@@ -194,7 +199,9 @@ Svaki red je samo orijentacija. Za sadržaj uvek otvori ceo dokument.
 | Sales Call 12/7/2026 | sales call | osnovne greške u DM razgovoru |
 | Sales Call 18/9/2026 | sales call | besplatno traženje, cilj i rok, pitch, hitnost, rate |
 | Sales Call 8-8-2026 | sales call | tipovi leadova, prva poruka, prigovori, dead lead |
+| SCA - UVOD | modul 6 | Lovrino kratko predstavljanje pred predavanja o DM settingu i closingu: zašto on predaje, ljudi kupuju rešenje problema, ne kopirati poruke doslovno; u folderu `teorija/6-LEAD GEN AND SALES/SCA - UVOD/` |
 | STORY FRAMEWORKS  | modul 2 | tipovi story-ja |
+| STORY FUNNELS | modul 6 | Lovrina lekcija: direktni i indirektni story funneli, 80/20 i učestalost, ankete / slideri / lajk / CTA, slanje uvodne poruke kroz story reply i dnevni limit DM poruka, primeri DM prepiski; u folderu `teorija/6-LEAD GEN AND SALES/STORY FUNNELS/` (uz screenshotove slajdova 9 i 10) |
 | STRUKTURA SHORT FORM CONTENTA  | modul 2 | hook, sub hook, CTA |
 | SALES FUNNEL-i | modul 6 | sales funnel i organski funneli: DM i story funnel, lead magnets i direct leads funnel, closed group funnel (Skool), VSL funnel, kombinovanje i retarget; u folderu `teorija/6-LEAD GEN AND SALES/SALES FUNNEL-i/` |
 | TIPOVI OSOBA U PRODAJI | modul 6 | treća lekcija modula 6: četiri tipa osoba (bull, owl, sheep, tiger), kako svakom prilagoditi ton, tempo i close; u folderu `teorija/6-LEAD GEN AND SALES/TIPOVI OSOBA U PRODAJI/` |
