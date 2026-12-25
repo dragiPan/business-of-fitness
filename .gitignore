@@ -2,3 +2,6 @@ desktop.ini
 Thumbs.db
 .DS_Store
 ~$*
+
+# snimci preko 100 MB (GitHub limit), ostaju samo lokalno
+*.mp4
